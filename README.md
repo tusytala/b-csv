@@ -25,8 +25,3 @@ Versión 1.0 (28 de diciembre de 2026), probada en un MSXVR real con la versión
 
 Ejecuta `B-CSV.BAS` en VR-BASIC y escribe la ruta del archivo, por ejemplo `datos/ejemplo.csv`.
 
-## Notas
-
-- La ñ se pinta con `CHR$(164)`, como en el navegador B-NAVIGATOR.
-- La carga se protege con `ON ERROR`, porque `EOF` no avisa al final del archivo en esta versión.
-- `CALL SPEED(100)` acelera el programa; pintar texto sigue siendo el límite.
